@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FasterUI - Awesome UI Dark Template for Webflow Agency</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#4F46E5',
+                        'primary-purple': '#7C3AED',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans antialiased">
+    
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-lg">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-black rounded-lg flex items-center justify-center">
+                        <i data-lucide="zap" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <span class="text-xl font-bold text-gray-900">FasterUI</span>
+                </div>
+                
+                <!-- Navigation Menu -->
+                <ul class="hidden md:flex items-center space-x-8 bg-white rounded-full px-8 py-3 shadow-sm">
+                    <li><a href="#home" class="text-gray-900 font-medium hover:text-primary-blue transition">Home</a></li>
+                    <li><a href="#about" class="text-gray-400 hover:text-gray-900 transition">About</a></li>
+                    <li><a href="#works" class="text-gray-400 hover:text-gray-900 transition">How it Works</a></li>
+                    <li><a href="#services" class="text-gray-400 hover:text-gray-900 transition">Services</a></li>
+                </ul>
+                
+                <!-- Auth Buttons -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <button class="text-gray-400 hover:text-gray-900 transition">Sign In</button>
+                    <button class="bg-primary-blue hover:bg-blue-700 text-white px-6 py-2.5 rounded-lg font-medium transition shadow-lg shadow-blue-500/30">
+                        Sign Up
+                    </button>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden" id="mobile-menu-btn">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-40 hidden">
+        <div class="bg-white h-full w-64 p-6 transform transition-transform">
+            <ul class="space-y-4 mt-16">
+                <li><a href="#home" class="block text-gray-900 font-medium">Home</a></li>
+                <li><a href="#about" class="block text-gray-400">About</a></li>
+                <li><a href="#works" class="block text-gray-400">How it Works</a></li>
+                <li><a href="#services" class="block text-gray-400">Services</a></li>
+                <li class="pt-4 border-t">
+                    <button class="block w-full text-left text-gray-400 mb-3">Sign In</button>
+                    <button class="block w-full bg-primary-blue text-white px-6 py-2.5 rounded-lg">Sign Up</button>
+                </li>
+            </ul>
+        </div>
+    </div>
+    
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 pb-32 overflow-hidden">
+        <!-- Background Gradient -->
+        <div class="absolute inset-0 z-0 flex items-center justify-center">
+            <img src="images/fon/Mask group.svg" alt="Background" class="max-w-3xl w-full h-auto opacity-80">
+        </div>
+        
+        <!-- Content -->
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-8">
+                    <span class="text-gray-900">Awesome UI</span>
+                    <span class="text-gray-900"> Dark Template</span>
+                    <span class="text-gray-900"> for</span>
+                    <br>
+                    <span class="text-gray-900">Webflow</span>
+                    <span class="text-gray-900"> Agency</span>
+                </h1>
+                
+                <button class="bg-gray-900 hover:bg-gray-800 text-white px-8 py-4 rounded-lg font-medium transition shadow-xl inline-flex items-center space-x-2">
+                    <span>Get in Touch</span>
+                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i data-lucide="chevron-down" class="w-6 h-6 text-gray-400"></i>
+        </div>
+    </section>
+    
+    <!-- What We Do Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-16">What We do</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Web Design Card -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center mb-6 shadow-sm">
+                        <i data-lucide="sparkles" class="w-6 h-6 text-gray-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Web Design</h3>
+                    <p class="text-gray-500 leading-relaxed">
+                        From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.
+                    </p>
+                </div>
+                
+                <!-- UI/UX Design Card -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center mb-6 shadow-sm">
+                        <i data-lucide="star" class="w-6 h-6 text-gray-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">UI/UX Design</h3>
+                    <p class="text-gray-500 leading-relaxed">
+                        From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.
+                    </p>
+                </div>
+                
+                <!-- Responsive Design Card -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center mb-6 shadow-sm">
+                        <i data-lucide="monitor-smartphone" class="w-6 h-6 text-gray-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Responsive Design</h3>
+                    <p class="text-gray-500 leading-relaxed">
+                        From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.
+                    </p>
+                </div>
+                
+                <!-- E-commerce Solutions Card -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center mb-6 shadow-sm">
+                        <i data-lucide="shopping-bag" class="w-6 h-6 text-gray-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">E-commerce Solutions:</h3>
+                    <p class="text-gray-500 leading-relaxed">
+                        From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.
+                    </p>
+                </div>
+                
+                <!-- Webflow Card (Featured) -->
+                <div class="bg-gradient-to-br from-primary-blue to-purple-600 rounded-2xl p-8 hover:shadow-xl transition flex items-center justify-center">
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-white rounded-lg flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="workflow" class="w-12 h-12 text-primary-blue"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white">Webflow</h3>
+                    </div>
+                </div>
+                
+                <!-- Custom Development Card -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition">
+                    <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center mb-6 shadow-sm">
+                        <i data-lucide="image" class="w-6 h-6 text-gray-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Custom Development</h3>
+                    <p class="text-gray-500 leading-relaxed">
+                        From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.
+                    </p>
+                </div>
+                
+                <!-- Team Image Card -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden hover:shadow-xl transition lg:col-span-2 md:row-span-2">
+                    <img src="images/team-placeholder.jpg" alt="Team working" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Check our Work Section -->
+    <section id="portfolio" class="relative py-20 bg-gray-100 overflow-hidden">
+        <!-- Background SVG -->
+        <div class="absolute inset-0 z-0 flex items-center justify-center pointer-events-none">
+            <img src="images/fon/2.svg" alt="Background" class="max-w-4xl w-full h-auto opacity-30">
+        </div>
+        
+        <!-- Content -->
+        <div class="container mx-auto px-6 relative z-10">
+            <!-- Header -->
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Check our Work</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Take a look at some of our recent projects to see how we've helped businesses like yours succeed online.
+                </p>
+            </div>
+            
+            <!-- Navigation Arrows -->
+            <div class="flex justify-between items-center mb-8">
+                <button class="w-12 h-12 rounded-lg bg-white shadow-md hover:shadow-lg transition flex items-center justify-center">
+                    <i data-lucide="arrow-left" class="w-5 h-5 text-gray-700"></i>
+                </button>
+                <button class="w-12 h-12 rounded-lg bg-white shadow-md hover:shadow-lg transition flex items-center justify-center">
+                    <i data-lucide="arrow-right" class="w-5 h-5 text-gray-700"></i>
+                </button>
+            </div>
+            
+            <!-- Portfolio Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <!-- Project 1 - Dark Mobile App -->
+                <div class="bg-gray-900 rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition group">
+                    <div class="p-8 h-96 flex flex-col justify-between relative">
+                        <div class="absolute inset-0 bg-gradient-to-br from-purple-600/20 to-transparent"></div>
+                        <div class="relative z-10">
+                            <div class="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center mb-4">
+                                <i data-lucide="smartphone" class="w-6 h-6 text-white"></i>
+                            </div>
+                            <h3 class="text-white text-xl font-bold mb-2">Mobile App Design</h3>
+                            <p class="text-gray-400 text-sm">User-centric mobile application with modern UI/UX principles</p>
+                        </div>
+                        <div class="relative z-10">
+                            <span class="text-purple-400 text-sm font-medium">View Project →</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 - Agency Website -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition">
+                    <div class="p-8 h-96 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="w-8 h-8 bg-gray-200 rounded-full"></div>
+                                <div class="flex space-x-2">
+                                    <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                    <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                    <div class="w-2 h-2 bg-gray-300 rounded-full"></div>
+                                </div>
+                            </div>
+                            <h3 class="text-gray-900 text-2xl font-bold mb-4 text-center">Agency With a Unlimited Possibilities</h3>
+                            <div class="flex justify-center space-x-4 mb-6">
+                                <div class="w-16 h-16 bg-yellow-400 rounded-full"></div>
+                                <div class="w-16 h-16 bg-purple-600 rounded-full"></div>
+                                <div class="w-16 h-16 bg-pink-500 rounded-full"></div>
+                            </div>
+                            <div class="text-center">
+                                <button class="bg-purple-600 text-white px-6 py-2 rounded-full text-sm">
+                                    Get Started
+                                </button>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-3 gap-2">
+                            <div class="bg-purple-100 rounded-lg aspect-square"></div>
+                            <div class="bg-orange-100 rounded-lg aspect-square"></div>
+                            <div class="bg-green-100 rounded-lg aspect-square"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 - Brand Identity -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition">
+                    <div class="p-8 h-96 flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <div class="bg-purple-50 rounded-xl p-6">
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-2xl font-bold text-purple-600">Justix</span>
+                                    <span class="text-sm text-gray-500">Logo</span>
+                                </div>
+                                <div class="flex space-x-2">
+                                    <div class="w-6 h-6 bg-purple-600 rounded"></div>
+                                    <div class="w-6 h-6 bg-blue-600 rounded"></div>
+                                </div>
+                            </div>
+                            <div class="bg-blue-50 rounded-xl p-6">
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-2xl font-bold text-blue-900">skychex</span>
+                                    <span class="text-sm text-gray-500">Brand</span>
+                                </div>
+                                <div class="flex space-x-2">
+                                    <div class="w-6 h-6 bg-blue-900 rounded"></div>
+                                    <div class="w-6 h-6 bg-orange-500 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Reviews Section -->
+            <div class="bg-white rounded-2xl p-8 shadow-lg max-w-2xl mx-auto">
+                <div class="flex items-center justify-center space-x-4">
+                    <!-- Avatars -->
+                    <div class="flex -space-x-3">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-purple-400 to-pink-400 border-4 border-white"></div>
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-yellow-400 to-orange-400 border-4 border-white"></div>
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-blue-400 to-cyan-400 border-4 border-white"></div>
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-green-400 to-emerald-400 border-4 border-white"></div>
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-red-400 to-pink-400 border-4 border-white"></div>
+                    </div>
+                    
+                    <!-- Rating -->
+                    <div class="text-left">
+                        <div class="flex items-center space-x-1 mb-1">
+                            <span class="text-2xl font-bold text-gray-900">5.0</span>
+                            <span class="text-gray-500 text-sm">Based on</span>
+                            <span class="text-gray-900 font-semibold">145</span>
+                            <span class="text-gray-500 text-sm">Reviews</span>
+                        </div>
+                        <div class="flex space-x-1">
+                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Pricing & FAQ Section -->
+    <section id="pricing" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-20">
+                <!-- Left Column - Pricing Header & CTA -->
+                <div>
+                    <h2 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6">Pricing</h2>
+                    <p class="text-gray-600 mb-12 leading-relaxed">
+                        Take a look at some of our recent projects to see how we've helped businesses like yours succeed online.
+                    </p>
+                    
+                    <!-- CTA Card -->
+                    <div class="bg-gray-50 rounded-3xl p-8 max-w-md">
+                        <h3 class="text-3xl font-bold text-gray-900 mb-8 leading-tight">
+                            Let's Schedule<br>a Meeting
+                        </h3>
+                        <button class="w-full bg-primary-blue hover:bg-blue-700 text-white px-8 py-4 rounded-xl font-medium transition shadow-lg shadow-blue-500/30 flex items-center justify-center space-x-2">
+                            <span>Schedule Meeting</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Right Column - Pricing Card -->
+                <div>
+                    <div class="bg-gray-50 rounded-3xl p-10 max-w-xl">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Unlimited Services</h3>
+                        <p class="text-gray-600 mb-8 leading-relaxed">
+                            Take a look at some of our recent projects to see how we've helped businesses like yours succeed online.
+                        </p>
+                        
+                        <!-- Features List -->
+                        <div class="grid grid-cols-2 gap-4 mb-10">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-6 h-6 rounded-full border-2 border-gray-400 flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="check" class="w-4 h-4 text-gray-400"></i>
+                                </div>
+                                <span class="text-gray-700 text-sm">Unlimited requests</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-6 h-6 rounded-full border-2 border-gray-400 flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="check" class="w-4 h-4 text-gray-400"></i>
+                                </div>
+                                <span class="text-gray-700 text-sm">Unlimited requests</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-6 h-6 rounded-full border-2 border-gray-400 flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="check" class="w-4 h-4 text-gray-400"></i>
+                                </div>
+                                <span class="text-gray-700 text-sm">Unlimited requests</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-6 h-6 rounded-full border-2 border-gray-400 flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="check" class="w-4 h-4 text-gray-400"></i>
+                                </div>
+                                <span class="text-gray-700 text-sm">Unlimited requests</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-6 h-6 rounded-full border-2 border-gray-400 flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="check" class="w-4 h-4 text-gray-400"></i>
+                                </div>
+                                <span class="text-gray-700 text-sm">Unlimited requests</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-6 h-6 rounded-full border-2 border-gray-400 flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="check" class="w-4 h-4 text-gray-400"></i>
+                                </div>
+                                <span class="text-gray-700 text-sm">Unlimited requests</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Price -->
+                        <div class="flex items-center justify-between border-t pt-8">
+                            <div class="flex items-baseline">
+                                <span class="text-5xl font-bold text-gray-900">$3,250</span>
+                                <span class="text-gray-500 ml-2">/mo</span>
+                            </div>
+                            <button class="w-12 h-12 rounded-full hover:bg-gray-200 transition flex items-center justify-center">
+                                <i data-lucide="arrow-right" class="w-5 h-5 text-gray-700"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- FAQ Section -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Left Column - FAQ Header with decorative background -->
+                <div class="relative">
+                    <!-- Decorative SVG Background -->
+                    <div class="absolute inset-0 flex items-center justify-center opacity-20 pointer-events-none">
+                        <svg width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M150 50 Q200 100 150 150 T150 250" stroke="#6366F1" stroke-width="40" fill="none" stroke-linecap="round"/>
+                            <path d="M50 100 Q100 150 50 200" stroke="#6366F1" stroke-width="40" fill="none" stroke-linecap="round"/>
+                            <path d="M250 100 Q200 150 250 200" stroke="#6366F1" stroke-width="40" fill="none" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-5xl md:text-6xl font-bold text-gray-900 leading-tight relative z-10">
+                        Frequently<br>Asked<br>Questions
+                    </h2>
+                </div>
+                
+                <!-- Right Column - FAQ Accordion -->
+                <div class="space-y-4">
+                    <!-- FAQ Item 1 - Open by default -->
+                    <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                        <button class="w-full flex items-center justify-between p-6 text-left hover:bg-gray-100 transition" onclick="toggleFaq(this)">
+                            <span class="text-lg font-semibold text-gray-900">How can I contact Inkyy Team?</span>
+                            <i data-lucide="minus" class="w-6 h-6 text-gray-700 flex-shrink-0"></i>
+                        </button>
+                        <div class="px-6 pb-6 text-gray-600 leading-relaxed">
+                            You can reach us through our contact form on our website or by emailing us at 
+                            <span class="font-semibold text-gray-900">hello@inkyy.com</span> We typically respond within 24 hours.
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 2 -->
+                    <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                        <button class="w-full flex items-center justify-between p-6 text-left hover:bg-gray-100 transition" onclick="toggleFaq(this)">
+                            <span class="text-lg font-semibold text-gray-900">What services do you offer?</span>
+                            <i data-lucide="plus" class="w-6 h-6 text-gray-700 flex-shrink-0"></i>
+                        </button>
+                        <div class="px-6 pb-6 text-gray-600 leading-relaxed hidden">
+                            We offer a wide range of services including web design, UI/UX design, responsive design, 
+                            e-commerce solutions, custom development, and Webflow development.
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 3 -->
+                    <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                        <button class="w-full flex items-center justify-between p-6 text-left hover:bg-gray-100 transition" onclick="toggleFaq(this)">
+                            <span class="text-lg font-semibold text-gray-900">Do you provide website maintenance services?</span>
+                            <i data-lucide="plus" class="w-6 h-6 text-gray-700 flex-shrink-0"></i>
+                        </button>
+                        <div class="px-6 pb-6 text-gray-600 leading-relaxed hidden">
+                            Yes, we provide comprehensive website maintenance services to ensure your site stays 
+                            up-to-date, secure, and performing at its best.
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 4 -->
+                    <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                        <button class="w-full flex items-center justify-between p-6 text-left hover:bg-gray-100 transition" onclick="toggleFaq(this)">
+                            <span class="text-lg font-semibold text-gray-900">How long does it take to design and develop a website?</span>
+                            <i data-lucide="plus" class="w-6 h-6 text-gray-700 flex-shrink-0"></i>
+                        </button>
+                        <div class="px-6 pb-6 text-gray-600 leading-relaxed hidden">
+                            The timeline varies depending on the project scope, but typically a standard website 
+                            takes 4-8 weeks from concept to launch.
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 5 -->
+                    <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                        <button class="w-full flex items-center justify-between p-6 text-left hover:bg-gray-100 transition" onclick="toggleFaq(this)">
+                            <span class="text-lg font-semibold text-gray-900">Do you require a deposit for projects?</span>
+                            <i data-lucide="plus" class="w-6 h-6 text-gray-700 flex-shrink-0"></i>
+                        </button>
+                        <div class="px-6 pb-6 text-gray-600 leading-relaxed hidden">
+                            Yes, we typically require a 50% deposit to begin work on your project, 
+                            with the remaining balance due upon completion.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="relative py-20 bg-gradient-to-br from-orange-100 via-purple-100 to-blue-200 overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute left-10 top-1/4 opacity-40">
+            <svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="40" r="30" fill="#FF6B6B" opacity="0.6"/>
+                <circle cx="60" cy="100" r="35" fill="#A78BFA" opacity="0.6"/>
+                <circle cx="140" cy="100" r="30" fill="#60A5FA" opacity="0.6"/>
+                <circle cx="80" cy="160" r="25" fill="#FCA5A5" opacity="0.6"/>
+                <circle cx="120" cy="160" r="30" fill="#C4B5FD" opacity="0.6"/>
+            </svg>
+        </div>
+        
+        <div class="absolute right-10 top-1/4 opacity-40">
+            <svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="100" cy="50" rx="60" ry="25" fill="#93C5FD" opacity="0.6" transform="rotate(-15 100 50)"/>
+                <ellipse cx="100" cy="100" rx="70" ry="30" fill="#C4B5FD" opacity="0.6" transform="rotate(10 100 100)"/>
+                <ellipse cx="100" cy="150" rx="65" ry="28" fill="#A5B4FC" opacity="0.6" transform="rotate(-20 100 150)"/>
+            </svg>
+        </div>
+        
+        <!-- Content -->
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="text-5xl md:text-6xl font-bold text-gray-900 text-center mb-12">
+                    Let's Get in Touch
+                </h2>
+                
+                <!-- Contact Form -->
+                <form class="space-y-6" id="contact-form">
+                    <!-- Email Field -->
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-900 mb-2">email</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email"
+                            placeholder="example@email.com"
+                            required
+                            class="w-full px-6 py-4 bg-white/80 backdrop-blur-sm border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-blue focus:border-transparent transition"
+                        >
+                    </div>
+                    
+                    <!-- Name Field -->
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-900 mb-2">name</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name"
+                            placeholder="full name"
+                            required
+                            class="w-full px-6 py-4 bg-white/80 backdrop-blur-sm border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-blue focus:border-transparent transition"
+                        >
+                    </div>
+                    
+                    <!-- Message Field -->
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-900 mb-2">message</label>
+                        <textarea 
+                            id="message" 
+                            name="message"
+                            rows="6"
+                            placeholder="write your message...."
+                            required
+                            class="w-full px-6 py-4 bg-white/80 backdrop-blur-sm border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-blue focus:border-transparent transition resize-none"
+                        ></textarea>
+                    </div>
+                    
+                    <!-- Submit Button -->
+                    <button 
+                        type="submit"
+                        class="w-full bg-primary-blue hover:bg-blue-700 text-white px-8 py-4 rounded-xl font-medium transition shadow-lg shadow-blue-500/30"
+                    >
+                        Get in Touch
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="relative bg-gradient-to-br from-orange-100 via-pink-100 to-purple-200 text-gray-900 py-16">
+        <div class="container mx-auto px-6">
+            <!-- Footer Card -->
+            <div class="bg-white rounded-3xl shadow-xl p-12 mb-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <!-- Left Column - Logo & Description -->
+                    <div>
+                        <div class="flex items-center space-x-2 mb-6">
+                            <div class="w-12 h-12 bg-black rounded-lg flex items-center justify-center">
+                                <i data-lucide="zap" class="w-7 h-7 text-white"></i>
+                            </div>
+                            <span class="text-2xl font-bold text-gray-900">FasterUI</span>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed mb-6">
+                            Ready to elevate your online presence? Contact us today to discuss your project and discover how we can bring your vision to life.
+                        </p>
+                        <div class="flex items-center space-x-2 text-sm text-gray-500">
+                            <i data-lucide="heart" class="w-4 h-4"></i>
+                            <span>Made with love powered by Inkyy.com</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Column - Navigation & Social -->
+                    <div class="flex flex-col items-end">
+                        <!-- Navigation Links -->
+                        <ul class="flex flex-wrap gap-8 mb-8">
+                            <li><a href="#home" class="text-gray-600 hover:text-gray-900 transition font-medium">Home</a></li>
+                            <li><a href="#about" class="text-gray-600 hover:text-gray-900 transition font-medium">About</a></li>
+                            <li><a href="#works" class="text-gray-600 hover:text-gray-900 transition font-medium">How it Works</a></li>
+                            <li><a href="#services" class="text-gray-600 hover:text-gray-900 transition font-medium">Services</a></li>
+                        </ul>
+                        
+                        <!-- Social Links -->
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 transition flex items-center justify-center">
+                                <i data-lucide="instagram" class="w-5 h-5 text-gray-700"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 transition flex items-center justify-center">
+                                <i data-lucide="linkedin" class="w-5 h-5 text-gray-700"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 transition flex items-center justify-center">
+                                <i data-lucide="twitter" class="w-5 h-5 text-gray-700"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 transition flex items-center justify-center">
+                                <i data-lucide="dribbble" class="w-5 h-5 text-gray-700"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
